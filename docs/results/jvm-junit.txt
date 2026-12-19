@@ -1,0 +1,16 @@
+com.osama.stillframe.EditorTest
+Tests 13, Failures 0, Errors 0, Skipped 0
+
+operationsUseVisibleAxes
+panZoomAndObjectInversion
+explicitSessionsAndHistory
+colorDefinitionAndAlpha
+boundedHistoryReordersAndPreservesClippedContent
+cropPresetsRoundAndReopenInAnyOrientation
+schemaValidationAndMigration
+boundsAndCorruption
+newObjectsUseTheVisibleAreaOfAPannedCrop
+allOrientationsAndReflections
+compactPreviewAdmitsTwelveMegapixelsOn192MiBHeap
+dimensionsAreRoundedAndNeverUpscaled
+plannerAccountsForCropLegacyDecodeAndOversize

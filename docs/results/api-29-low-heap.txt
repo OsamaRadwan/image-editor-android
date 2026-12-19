@@ -1,0 +1,4 @@
+api=29 heap=16777216 input=4000 × 3000 preview=512x384 safe=1044 × 783 ms=21
+api=29 heap=16777216 input=8000 × 6000 preview=512x384 safe=1044 × 783 ms=79
+api=29 heap=16777216 input=15000 × 900 preview=512x31 safe=3891 × 233 ms=19
+api=29 heap=16777216 input=1080 × 2160 preview=256x512 safe=652 × 1304 ms=11

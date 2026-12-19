@@ -1,0 +1,6 @@
+composition api=29 input=4000 × 3000 importMs=280 heap=536870912 editorBytes=15728640 previewBytes=786432 safe=4000 × 3000 output=4000 × 3000 jpegMs=463 encodedBytes=451551 sampledPssKiB=127388
+composition api=29 input=8000 × 6000 importMs=336 heap=536870912 editorBytes=15728640 previewBytes=786432 safe=5241 × 3931 output=2000 × 1500 jpegMs=241 encodedBytes=215139 sampledPssKiB=129262
+api=29 heap=536870912 input=4000 × 3000 preview=2048x1536 safe=4000 × 3000 ms=56
+api=29 heap=536870912 input=8000 × 6000 preview=2048x1536 safe=4998 × 3749 ms=86
+api=29 heap=536870912 input=15000 × 900 preview=2048x123 safe=15000 × 900 ms=18
+api=29 heap=536870912 input=1080 × 2160 preview=1024x2048 safe=1080 × 2160 ms=22

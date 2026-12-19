@@ -1,0 +1,5 @@
+COMPARE width=1020 height=765 meanChannelError=0.837360416933658 medianMaxError=1 p95MaxError=3
+ELLIPSE screen left=175 right=334 top=94 bottom=181
+ELLIPSE export left=175 right=334 top=94 bottom=181
+SAVE,1,426,150253,9,4000,3000,452177,8ac4e2a68b48ac5f2884df154469de89b065d481745b9e3ef4f9792f5e83c27c
+OK compare

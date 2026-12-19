@@ -1,0 +1,4 @@
+COMPARE restored the panned view at 274%
+CANCEL matched every pixel at 274%
+RECENTER matched every pixel at 140%
+OK zoom

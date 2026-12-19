@@ -1,0 +1,11 @@
+Intermediate failures reproduced on the HMD Skyline before the corresponding fixes
+
+Error in cancelCropRecoversTheOpeningViewport(com.osama.stillframe.WorkflowTest):
+java.lang.AssertionError: expected:<Viewport(zoom=2.744, pan=Point(x=-140.0, y=78.0))> but was:<Viewport(zoom=1.0, pan=Point(x=0.0, y=0.0))>
+Error in zoomButtonsForgetOldPanAtFit(com.osama.stillframe.WorkflowTest):
+java.lang.AssertionError: expected:<Point(x=0.0, y=0.0)> but was:<Point(x=800.0, y=0.0)>
+Error in resizingLinksBothDirectionsAndNeverUpscales(com.osama.stillframe.WorkflowTest):
+java.lang.AssertionError: Failed to inject touch input.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (ContentDescription = 'Back' (ignoreCase: false))
+
+See android-1.0.1.txt for the complete passing suite after correction.

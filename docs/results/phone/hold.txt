@@ -1,0 +1,4 @@
+Held pinch changed the image and zoom indicator before release
+Panning changed image pixels and kept the zoom readout stable
+Released at 200% and Fit restored the original edited preview pixel for pixel
+OK hold

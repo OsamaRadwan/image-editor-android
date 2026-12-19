@@ -1,0 +1,81 @@
+plugins {
+    alias(libs.plugins.android)
+    alias(libs.plugins.kotlin)
+    alias(libs.plugins.compose)
+    alias(libs.plugins.serialization)
+}
+if (providers.gradleProperty("stillframeBuildRoot").isPresent()) {
+    // Keep the generated subtree scoped to this module, including for clean.
+    layout.buildDirectory.set(new File(providers.gradleProperty("stillframeBuildRoot").get(), "stillframe-app-build"))
+}
+android {
+    namespace 'com.osama.stillframe'
+    compileSdk libs.versions.compileSdk.get().toInteger()
+    buildToolsVersion libs.versions.buildTools.get()
+    defaultConfig {
+        applicationId 'com.osama.stillframe'
+        minSdk libs.versions.minSdk.get().toInteger()
+        targetSdk libs.versions.targetSdk.get().toInteger()
+        versionCode 2
+        versionName "1.0.1"
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
+        vectorDrawables.useSupportLibrary = true
+    }
+    def signingVars = ['STILLFRAME_STORE','STILLFRAME_STORE_PASSWORD','STILLFRAME_ALIAS','STILLFRAME_KEY_PASSWORD']
+    def hasReleaseKey = signingVars.every { System.getenv(it) }
+    signingConfigs {
+        if (hasReleaseKey) {
+            production {
+                storeFile file(System.getenv('STILLFRAME_STORE'))
+                storePassword System.getenv('STILLFRAME_STORE_PASSWORD')
+                keyAlias System.getenv('STILLFRAME_ALIAS')
+                keyPassword System.getenv('STILLFRAME_KEY_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        debug { applicationIdSuffix '.debug' }
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (hasReleaseKey) signingConfig signingConfigs.production
+        }
+        preview {
+            initWith release
+            applicationIdSuffix '.preview'
+            versionNameSuffix '-preview'
+            signingConfig signingConfigs.debug
+            matchingFallbacks = ['release']
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildFeatures { compose true }
+    packaging { resources { excludes += '/META-INF/{AL2.0,LGPL2.1}' } }
+    testOptions { animationsDisabled true }
+}
+kotlin { compilerOptions { jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17 } }
+dependencies {
+    implementation platform(libs.compose.bom)
+    implementation libs.activity
+    implementation libs.core
+    implementation libs.lifecycle.compose
+    implementation libs.lifecycle.model
+    implementation libs.compose.ui
+    implementation libs.compose.foundation
+    implementation libs.compose.material
+    implementation libs.exif
+    implementation libs.coroutines
+    implementation libs.serialization
+    implementation libs.datastore
+    testImplementation libs.junit
+    androidTestImplementation platform(libs.compose.bom)
+    androidTestImplementation libs.android.junit
+    androidTestImplementation libs.android.runner
+    androidTestImplementation libs.android.core
+    androidTestImplementation libs.compose.test
+    debugImplementation libs.compose.manifest
+}

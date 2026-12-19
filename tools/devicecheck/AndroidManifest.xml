@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.osama.stillframe.devicecheck">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35" />
+    <application android:allowBackup="false" android:testOnly="true" android:label="Stillframe device tests"/>
+    <instrumentation android:name=".Check" android:targetPackage="com.osama.stillframe.preview" />
+</manifest>

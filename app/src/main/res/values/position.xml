@@ -1,0 +1,4 @@
+<resources>
+    <string name="position_x">Horizontal position</string>
+    <string name="position_y">Vertical position</string>
+</resources>

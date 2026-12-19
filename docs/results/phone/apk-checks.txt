@@ -1,0 +1,31 @@
+Stillframe 1.0.1-preview on HMD Skyline
+APK bytes 1622591
+SHA-256 65ea36b0392e04d4b2492d79f117ee7bbf2af0ac3fa8a8965ddb48541de82f62
+Installed base APK SHA-256 65ea36b0392e04d4b2492d79f117ee7bbf2af0ac3fa8a8965ddb48541de82f62
+Installed base APK bytes 1622591
+Installed package directory allocated KiB 1595
+
+apksigner verify
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate SHA-256 digest: d65756ab01f3c9691f5e568b59063c60fb6ef86064f5f734c47f1a6d22ba26d3
+
+zipalign -c -P 16 4 passed
+
+aapt2 dump badging
+package: name='com.osama.stillframe.preview' versionCode='2' versionName='1.0.1-preview' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+minSdkVersion:'26'
+targetSdkVersion:'35'
+uses-permission: name='com.osama.stillframe.preview.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'Stillframe'
+launchable-activity: name='com.osama.stillframe.MainActivity'  label='' icon=''
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+
+Gradle lintDebug
+No issues found.
